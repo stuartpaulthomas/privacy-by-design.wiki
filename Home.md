@@ -10,9 +10,9 @@ The idea here is to present an approach to capturing privacy (EU, UK) requiremen
 
 The three-phased approach takes the form of:
 
-Phase one: [Capture the business case]->[Privacy Impact Assessment]->[Ensure funding for state of the art, appropriate, proportionate privacy enhancing technologies, processes, practices, and people are available and suitable]
+**Phase one:** [Capture the business case]->[Privacy Impact Assessment]->[Ensure funding for state of the art, appropriate, proportionate privacy enhancing technologies, processes, practices, and people are available and suitable]
 
-Phase two: [Funded business case / project]->[Capture the privacy requirements]->[Create privacy stories]->[Implement controls]-[data lifecycle management]
+**Phase two:** [Funded business case / project]->[Capture the privacy requirements]->[Create privacy stories]->[Implement controls]-[data lifecycle management]
 
-Phase three: [Lifecycle management]:[Birth]->[Life]->[Death] (Governance, risk and compliance)
+**Phase three:** [Lifecycle management]:[Birth]->[Life]->[Death] (Governance, risk and compliance)
 
